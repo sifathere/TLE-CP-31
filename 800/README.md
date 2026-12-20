@@ -1,6 +1,6 @@
 # Rating 800 — TLE CP-31 Sheet
 
-Progress: **5 / 30** solved (`25` remaining in [`queue.txt`](./queue.txt)).
+Progress: **7 / 30** solved (`23` remaining in [`queue.txt`](./queue.txt)).
 
 | # | Problem | Link | Solution | Complexity | Date |
 | :-: | :--- | :---: | :--- | :---: | :---: |
@@ -9,3 +9,5 @@ Progress: **5 / 30** solved (`25` remaining in [`queue.txt`](./queue.txt)).
 | 03 | **1900A** — Cover in Water | [Codeforces](https://codeforces.com/problemset/problem/1900/A) | [`03_1900A_Cover_in_Water.cpp`](./03_1900A_Cover_in_Water.cpp) | $O(n)$ | 2026-12-17 |
 | 04 | **1899A** — Game with Integers | [Codeforces](https://codeforces.com/problemset/problem/1899/A) | [`04_1899A_Game_with_Integers.cpp`](./04_1899A_Game_with_Integers.cpp) | $O(1)$ | 2026-12-18 |
 | 05 | **1896A** — Jagged Swaps | [Codeforces](https://codeforces.com/problemset/problem/1896/A) | [`05_1896A_Jagged_Swaps.cpp`](./05_1896A_Jagged_Swaps.cpp) | $O(n)$ | 2026-12-18 |
+| 06 | **1890A** — Doremy's Paint 3 | [Codeforces](https://codeforces.com/problemset/problem/1890/A) | [`06_1890A_Doremys_Paint_3.cpp`](./06_1890A_Doremys_Paint_3.cpp) | $O(n)$ | 2026-12-21 |
+| 07 | **1881A** — Don't Try to Count | [Codeforces](https://codeforces.com/problemset/problem/1881/A) | [`07_1881A_Dont_Try_to_Count.cpp`](./07_1881A_Dont_Try_to_Count.cpp) | $O(n \cdot m)$ | 2026-12-21 |
