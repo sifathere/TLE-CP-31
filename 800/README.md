@@ -1,6 +1,6 @@
 # Rating 800 — TLE CP-31 Sheet
 
-Progress: **9 / 30** solved (`21` remaining in [`queue.txt`](./queue.txt)).
+Progress: **11 / 30** solved (`19` remaining in [`queue.txt`](./queue.txt)).
 
 | # | Problem | Link | Solution | Complexity | Date |
 | :-: | :--- | :---: | :--- | :---: | :---: |
@@ -13,3 +13,5 @@ Progress: **9 / 30** solved (`21` remaining in [`queue.txt`](./queue.txt)).
 | 07 | **1881A** — Don't Try to Count | [Codeforces](https://codeforces.com/problemset/problem/1881/A) | [`07_1881A_Dont_Try_to_Count.cpp`](./07_1881A_Dont_Try_to_Count.cpp) | $O(n \cdot m)$ | 2026-12-21 |
 | 08 | **1878A** — How Much Does Daytona Cost? | [Codeforces](https://codeforces.com/problemset/problem/1878/A) | [`08_1878A_How_Much_Does_Daytona_Cost.cpp`](./08_1878A_How_Much_Does_Daytona_Cost.cpp) | $O(n)$ | 2026-12-21 |
 | 09 | **1877A** — Goals of Victory | [Codeforces](https://codeforces.com/problemset/problem/1877/A) | [`09_1877A_Goals_of_Victory.cpp`](./09_1877A_Goals_of_Victory.cpp) | $O(n)$ | 2026-12-21 |
+| 10 | **1873C** — Target Practice | [Codeforces](https://codeforces.com/problemset/problem/1873/C) | [`10_1873C_Target_Practice.cpp`](./10_1873C_Target_Practice.cpp) | $O(1)$ | 2026-12-22 |
+| 11 | **1866A** — Ambitious Kid | [Codeforces](https://codeforces.com/problemset/problem/1866/A) | [`11_1866A_Ambitious_Kid.cpp`](./11_1866A_Ambitious_Kid.cpp) | $O(n)$ | 2026-12-22 |
