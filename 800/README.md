@@ -1,6 +1,6 @@
 # Rating 800 — TLE CP-31 Sheet
 
-Progress: **7 / 30** solved (`23` remaining in [`queue.txt`](./queue.txt)).
+Progress: **9 / 30** solved (`21` remaining in [`queue.txt`](./queue.txt)).
 
 | # | Problem | Link | Solution | Complexity | Date |
 | :-: | :--- | :---: | :--- | :---: | :---: |
@@ -11,3 +11,5 @@ Progress: **7 / 30** solved (`23` remaining in [`queue.txt`](./queue.txt)).
 | 05 | **1896A** — Jagged Swaps | [Codeforces](https://codeforces.com/problemset/problem/1896/A) | [`05_1896A_Jagged_Swaps.cpp`](./05_1896A_Jagged_Swaps.cpp) | $O(n)$ | 2026-12-18 |
 | 06 | **1890A** — Doremy's Paint 3 | [Codeforces](https://codeforces.com/problemset/problem/1890/A) | [`06_1890A_Doremys_Paint_3.cpp`](./06_1890A_Doremys_Paint_3.cpp) | $O(n)$ | 2026-12-21 |
 | 07 | **1881A** — Don't Try to Count | [Codeforces](https://codeforces.com/problemset/problem/1881/A) | [`07_1881A_Dont_Try_to_Count.cpp`](./07_1881A_Dont_Try_to_Count.cpp) | $O(n \cdot m)$ | 2026-12-21 |
+| 08 | **1878A** — How Much Does Daytona Cost? | [Codeforces](https://codeforces.com/problemset/problem/1878/A) | [`08_1878A_How_Much_Does_Daytona_Cost.cpp`](./08_1878A_How_Much_Does_Daytona_Cost.cpp) | $O(n)$ | 2026-12-21 |
+| 09 | **1877A** — Goals of Victory | [Codeforces](https://codeforces.com/problemset/problem/1877/A) | [`09_1877A_Goals_of_Victory.cpp`](./09_1877A_Goals_of_Victory.cpp) | $O(n)$ | 2026-12-21 |

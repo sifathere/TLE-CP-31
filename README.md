@@ -6,7 +6,7 @@ Clean, documented **C++17** solutions to the **TLE Eliminators CP-31 Sheet** pro
 
 | Rating | Solved | Folder |
 | :---: | :---: | :--- |
-| **800** | 7 / 30 | [`800/`](./800/README.md) |
+| **800** | 9 / 30 | [`800/`](./800/README.md) |
 
 ## File Naming Convention
 `<NN>_<ContestID><Index>_<Problem_Name>.cpp` — e.g. `02_1901A_Line_Trip.cpp`
