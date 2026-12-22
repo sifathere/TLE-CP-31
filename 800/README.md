@@ -1,6 +1,6 @@
 # Rating 800 — TLE CP-31 Sheet
 
-Progress: **11 / 30** solved (`19` remaining in [`queue.txt`](./queue.txt)).
+Progress: **13 / 30** solved (`17` remaining in [`queue.txt`](./queue.txt)).
 
 | # | Problem | Link | Solution | Complexity | Date |
 | :-: | :--- | :---: | :--- | :---: | :---: |
@@ -15,3 +15,5 @@ Progress: **11 / 30** solved (`19` remaining in [`queue.txt`](./queue.txt)).
 | 09 | **1877A** — Goals of Victory | [Codeforces](https://codeforces.com/problemset/problem/1877/A) | [`09_1877A_Goals_of_Victory.cpp`](./09_1877A_Goals_of_Victory.cpp) | $O(n)$ | 2026-12-21 |
 | 10 | **1873C** — Target Practice | [Codeforces](https://codeforces.com/problemset/problem/1873/C) | [`10_1873C_Target_Practice.cpp`](./10_1873C_Target_Practice.cpp) | $O(1)$ | 2026-12-22 |
 | 11 | **1866A** — Ambitious Kid | [Codeforces](https://codeforces.com/problemset/problem/1866/A) | [`11_1866A_Ambitious_Kid.cpp`](./11_1866A_Ambitious_Kid.cpp) | $O(n)$ | 2026-12-22 |
+| 12 | **1862B** — Sequence Game | [Codeforces](https://codeforces.com/problemset/problem/1862/B) | [`12_1862B_Sequence_Game.cpp`](./12_1862B_Sequence_Game.cpp) | $O(n)$ | 2026-12-22 |
+| 13 | **1859A** — United We Stand | [Codeforces](https://codeforces.com/problemset/problem/1859/A) | [`13_1859A_United_We_Stand.cpp`](./13_1859A_United_We_Stand.cpp) | $O(n)$ | 2026-12-22 |
